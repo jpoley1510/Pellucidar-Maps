@@ -3,18 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pellucidar — Village Atlas</title>
-<meta name="description" content="An illustrated atlas of the villages of Pellucidar: Beyond the Wasteland.">
-<style>
-:root{color-scheme:light;--paper:#f4eee0;--ink:#1e2c23;--muted:#54634f;--line:#cec8b5;--forest:#203b2e}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif}header{background:var(--forest);color:#f4eee0;padding:3.5rem max(1.5rem,calc((100% - 1160px)/2));border-bottom:4px solid #ad8d54}header p{margin:0 0 .6rem;text-transform:uppercase;font:600 .72rem system-ui;letter-spacing:.19em}h1{font-size:clamp(2.2rem,5vw,4rem);margin:0;line-height:1.05;font-weight:normal}header .intro{font-size:1rem;line-height:1.5;margin:1rem 0 0;text-transform:none;letter-spacing:0;font-family:Georgia,serif;font-weight:400;color:#d0dcca}main{max-width:1160px;margin:0 auto;padding:2.5rem 1.5rem 4rem}h2{font-size:1.8rem;margin:0 0 1.3rem;font-weight:normal}.villages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.75rem}.village{background:#fffdf6;border:1px solid var(--line);border-radius:.4rem;overflow:hidden}.art{display:block;background:#d8dcc9;aspect-ratio:1;overflow:hidden;position:relative}.art img{width:100%;height:100%;object-fit:cover;display:block}.art:hover img{opacity:.92}.details{padding:1.4rem}.details h3{margin:0;font-size:1.5rem;font-weight:normal}.details p{margin:.6rem 0 1.1rem;color:var(--muted);line-height:1.5}.button{display:inline-block;border:1px solid var(--forest);border-radius:.25rem;padding:.65rem .9rem;color:var(--forest);text-decoration:none;font:600 .85rem system-ui}.button:hover,.button:focus-visible{background:var(--forest);color:#fff}.missing{display:flex;height:100%;align-items:center;justify-content:center;padding:1rem;text-align:center;color:var(--muted);font-size:1rem}footer{padding:1.1rem 1.5rem;color:var(--muted);border-top:1px solid var(--line);text-align:center;font:400 .8rem system-ui}
-</style>
+<title>Pellucidar: Beyond the Wasteland</title>
+<meta name="description" content="Maps and illustrated settlements for Pellucidar: Beyond the Wasteland.">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<header><p>Beyond the Wasteland</p><h1>Pellucidar Village Atlas</h1><div class="intro">Explore the hidden settlements of the primeval frontier.</div></header>
-<main><h2>Arboreal Ape-Men</h2><section class="villages" aria-label="Village maps">
-<article class="village"><a class="art" href="Villages/Tirak.png" target="_blank" rel="noopener"><img src="Villages/Tirak.png" alt="Tirak, an interconnected rainforest canopy village" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'missing',textContent:'Illustration awaiting upload'}))"></a><div class="details"><h3>Tirak</h3><p>Family platforms and woven shelters spread through the canopy beside the river.</p><a class="button" href="Villages/Tirak.png" target="_blank" rel="noopener">Open full village map</a></div></article>
-<article class="village"><a class="art" href="Villages/Tiertun.png" target="_blank" rel="noopener"><img src="Villages/Tiertun.png" alt="Tiertun, a compact hidden canopy hamlet" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'missing',textContent:'Illustration awaiting upload'}))"></a><div class="details"><h3>Tiertun</h3><p>A sheltered cluster of treetop dwellings and branch walkways around a great tree.</p><a class="button" href="Villages/Tiertun.png" target="_blank" rel="noopener">Open full village map</a></div></article>
-</section></main>
-<footer>Pellucidar: Beyond the Wasteland · Player-facing atlas</footer>
-</body></html>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>PELLUCIDAR</h1>
+    <p class="subtitle">Beyond the Wasteland</p>
+    <span class="hero-divider" aria-hidden="true"></span>
+  </div>
+</header>
+<main class="home-main">
+  <nav class="directory" aria-label="Campaign pages">
+    <a class="directory-link" href="village-atlas.html">
+      <img src="Villages/Tiertun.png" alt="">
+      <span class="directory-text"><span class="directory-title">Village Atlas</span><span class="directory-description">Explore the illustrated settlements of Pellucidar.</span></span>
+      <span class="directory-arrow" aria-hidden="true">→</span>
+    </a>
+  </nav>
+</main>
+<footer>Pellucidar: Beyond the Wasteland</footer>
+</body>
+</html>
