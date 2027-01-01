@@ -6,8 +6,8 @@ Campaign atlas and GM encyclopedia for Pellucidar: Beyond the Wasteland.
 
 ### 1. Campaign encyclopedia and maps
 - [x] Campaign homepage and Village Atlas
-- [x] Volume I: searchable Bestiary (52 entries, text edition)
-- [ ] Restore original Bestiary illustrations from the source guide
+- [x] Volume I: illustrated searchable Bestiary (52 entries)
+- [x] Restore all 52 original campaign paintings from the final illustrated source guide
 - [x] Volume II: illustrated searchable Peoples and Backgrounds (36 race/ancestry profiles, 283 profession templates, 26 experienced NPC references; all previously missing profile illustrations generated)
 - [ ] Volume III: Characters
 - [ ] Regional atlas with settlement pages and tactical battle map library (horizontal hexes, 2 yards/hex, max 60 × 60; larger settlements split into connected maps)
