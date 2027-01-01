@@ -58,3 +58,28 @@ deny(fn()=>$gm($state,'gm_replace',['records'=>[hero('__proto__','Invalid')]]),4
 deny(fn()=>$gm($state,'gm_replace',['records'=>[array_replace(hero('hero-a','Invalid'),['attributes'=>['d4']])]]),400,'malformed attributes rejected');
 deny(fn()=>$gm($state,'gm_replace',['records'=>[array_replace(hero('hero-a','Invalid'),['advances'=>-1])]]),400,'invalid advance count rejected');
 echo "$n successful policy checks.\n";
+
+
+require __DIR__.'/../pellucidar-campaign/site.php';
+check(pca_site_access('public',false,false),'public homepage available anonymously');
+check(!pca_site_access('gm',false,false),'anonymous denied GM book and artwork');
+check(!pca_site_access('gm',false,true),'player denied GM book and artwork');
+check(pca_site_access('gm',true,false),'GM can access GM resources');
+check(!pca_site_access('atlas',false,false),'guest denied atlas');
+check(pca_site_access('atlas',false,true),'player permitted player-facing atlas');
+check(pca_site_access('atlas',true,false),'GM permitted atlas');
+check(!pca_site_access('unknown',true,true),'unknown access class fails closed');
+function wp_unslash($v){return stripslashes($v);}
+function home_url($v){return 'https://example.test'.$v;}
+$_GET=[]; $_SERVER['REQUEST_URI']='/';
+check(pca_site_request()==='index.html','root renders campaign homepage');
+$_GET=['pellucidar'=>'1'];$_SERVER['REQUEST_URI']='/?pellucidar=1';
+check(pca_site_request()===null,'existing character portal not intercepted');
+$_GET=[];$_SERVER['REQUEST_URI']='/bestiary.html';
+check(pca_site_request()==='bestiary.html','legacy clean book URL routed');
+$_GET=['pellucidar_site'=>'bestiary-art/B001.jpg'];$_SERVER['REQUEST_URI']='/?pellucidar_site=bestiary-art/B001.jpg';
+check(pca_site_request()==='bestiary-art/B001.jpg','exact asset route');
+$_GET=['pellucidar_site'=>['x']];check(pca_site_request()==='__invalid__','array query rejected');
+$_GET=[];$_SERVER['REQUEST_URI']='/wp-admin/';
+check(pca_site_request()===null,'WordPress administration unaffected');
+echo "$n successful policy checks, including reference access.\n";
