@@ -9,7 +9,10 @@ Campaign atlas and GM encyclopedia for Pellucidar: Beyond the Wasteland.
 - [x] Volume I: illustrated searchable Bestiary (52 entries)
 - [x] Restore all 52 original campaign paintings from the final illustrated source guide
 - [x] Volume II: illustrated searchable Peoples and Backgrounds (36 race/ancestry profiles, 283 profession templates, 26 experienced NPC references; all previously missing profile illustrations generated)
-- [ ] Volume III: Characters
+- [x] Volume III: 13 searchable literary NPCs as starter records in Characters
+- [ ] Transfer all 13 original Volume III paintings (prepared locally; computer connection interrupted)
+- [x] Initial browser-local Characters workspace: Heroes/NPCs, searchable records, edit, duplicate, print, JSON backup/restore, all 36 profiles and 283 profession templates, preliminary budgets
+- [ ] Browser UI acceptance test and full rules audit / app-format round-trip verification
 - [ ] Regional atlas with settlement pages and tactical battle map library (horizontal hexes, 2 yards/hex, max 60 × 60; larger settlements split into connected maps)
 
 ### 2. Secure access and shared data
@@ -23,6 +26,7 @@ Campaign atlas and GM encyclopedia for Pellucidar: Beyond the Wasteland.
 - [ ] Port the existing Savage Worlds GM Assistant functionality: character and creature creation, ancestry/background/profession, Edges and Hindrances, ranks, prerequisites, advancement history, audit, creature variants, Roll20 export, campaign settings, and import/export.
 - [ ] Preserve the existing GM Assistant until the web version is tested and approved.
 - [ ] Integrate the encyclopedia, atlas, map library, NPC directory and adventure journal into the GM dashboard.
+- [ ] Replace the browser-local prototype with authenticated shared storage; migrate local backups and validate full creation and advancement functionality.
 
 ### 4. Player portal and authorized advancement
 - [ ] Upon login, show the player's assigned characters on their landing page.
